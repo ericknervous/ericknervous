@@ -1,18 +1,23 @@
-<h2>ʜɪ, ɪ'ᴍ ᴇ́ʀɪᴄᴋ!<img width="32" src="./media/outros/handWaving.gif"/></h2> 
+# Érick Sanchez
 
-I a'm a Support Analyst and a programming student.
+**Suporte a sistemas e ERP · Infraestrutura de TI · Back-end em Lua**
 
-- 🎂 29 years old. <br>
-- 🏠 Living in São Paulo, Brazil. <br>
-- 🎓 I have a degree in **Information Technology Management** and I am also a **Computer Technician**.<br>
-- 📚 Studying **Lua** and **JavaScript**. <br>
-- ⚡ <strong>Languages</strong>: Lua, JavaScript, VBA<br>
+Salto, SP
 
-<br>
+## Experiência técnica
 
-[![Linkedin Badge](https://img.shields.io/badge/-ericksanchez-063f5b?style=flat-square&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/erick-alexandre-sanchez/)](https://www.linkedin.com/in/erick-alexandre-sanchez/) 
-[![Gmail Badge](https://img.shields.io/badge/-erickfelippesanchez@gmail.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white&link=mailto:erickfelippesanchez@gmail.com)](mailto:erickfelippesanchez@gmail.com) <br>
-> 🌍 - <strong>Paradise Group</strong><br><br>
-> [![Discord Badge](https://img.shields.io/badge/High-7289DA?style=for-the-badge&logo=discord&logoColor=white)]((https://discord.gg/highcity))
-[![Discord Badge](https://img.shields.io/badge/Raze-7289DA?style=for-the-badge&logo=discord&logoColor=white)](discord.gg/razeroleplay)
-[![Discord Badge](https://img.shields.io/badge/Mali-7289DA?style=for-the-badge&logo=discord&logoColor=white)](discord.gg/malicity)
+- Prestei suporte a usuários em todos os módulos do **ERP ConnectStore**, incluindo emissão de notas fiscais eletrônicas e uso de certificados digitais.
+- Atuei com **manutenção de estações, Active Directory e diagnóstico de redes**. Tenho experiência com Linux, Microsoft 365, monitoramento no Zabbix e painéis no Grafana.
+- Desenvolvi aplicações **back-end em Lua** e trabalho com APIs e MariaDB.
+
+## Projeto em destaque
+
+No **Mandaqui**, plataforma de gestão de delivery para restaurantes, defino requisitos e acompanho a validação de melhorias no agendamento, nos pagamentos e na edição de pedidos pelo WhatsApp. [Site do projeto](https://mandaqui.net/)
+
+## Formação
+
+- Gestão de Tecnologia da Informação pela Fatec Itu
+- Pós-graduação em Informática na Educação pela Faculdade Alcance
+- Técnico em Informática pelo IFSP
+
+[LinkedIn](https://www.linkedin.com/in/erick-alexandre-sanchez/) · [E-mail](mailto:erickfelippesanchez@gmail.com)
