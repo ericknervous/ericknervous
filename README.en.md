@@ -30,13 +30,18 @@ A delivery management platform for restaurants. I define requirements and valida
 
 </details>
 
-### [Gestão Financeira Santa Rosa](https://github.com/ericknervous/gestao-financeira-santa-rosa)
+### Gestão Financeira Santa Rosa
 
 A Java Android app for tracking household expenses, credit card bills, and savings goals. It imports Pix payment receipts shared from Android and can sync transactions to Google Sheets.
 
-### [Entregaê](https://github.com/ericknervous/entregae)
+### Entregaê
 
 A Java Android app for delivery drivers to log their shifts, estimate fuel costs, and track earnings per kilometer.
+
+<p>
+  <img src="./media/entregae-inicio.png" width="240" alt="Entregaê dashboard showing earnings and fuel costs">
+  <img src="./media/entregae-relatorio.png" width="240" alt="Entregaê report with earnings per kilometer and a shift summary">
+</p>
 
 ## AI in development
 

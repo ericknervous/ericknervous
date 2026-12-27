@@ -30,13 +30,18 @@ Plataforma de gestão de delivery para restaurantes. Defino requisitos e valido 
 
 </details>
 
-### [Gestão Financeira Santa Rosa](https://github.com/ericknervous/gestao-financeira-santa-rosa)
+### Gestão Financeira Santa Rosa
 
 App Android em Java para acompanhar despesas, faturas e metas do orçamento familiar. Lê comprovantes Pix compartilhados no Android e permite sincronizar lançamentos com Google Sheets.
 
-### [Entregaê](https://github.com/ericknervous/entregae)
+### Entregaê
 
 App Android em Java para entregadores registrarem jornadas, calcularem custos de gasolina e acompanharem faturamento por quilômetro.
+
+<p>
+  <img src="./media/entregae-inicio.png" width="240" alt="Tela inicial do Entregaê com faturamento e custo de combustível">
+  <img src="./media/entregae-relatorio.png" width="240" alt="Relatório do Entregaê com ganhos por quilômetro e resumo de uma jornada">
+</p>
 
 ## IA no desenvolvimento
 
