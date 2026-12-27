@@ -34,6 +34,11 @@ Plataforma de gestão de delivery para restaurantes. Defino requisitos e valido 
 
 App Android em Java para acompanhar despesas, faturas e metas do orçamento familiar. Lê comprovantes Pix compartilhados no Android e permite sincronizar lançamentos com Google Sheets.
 
+<p>
+  <img src="./media/gestao-santa-rosa-inicio.png" width="240" alt="Tela inicial do Gestão Financeira Santa Rosa com saldo e movimentações fictícias">
+  <img src="./media/gestao-santa-rosa-relatorio.png" width="240" alt="Relatório mensal do Gestão Financeira Santa Rosa com receitas e despesas fictícias">
+</p>
+
 ### Entregaê
 
 App Android em Java para entregadores registrarem jornadas, calcularem custos de gasolina e acompanharem faturamento por quilômetro.

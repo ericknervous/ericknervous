@@ -34,6 +34,11 @@ A delivery management platform for restaurants. I define requirements and valida
 
 A Java Android app for tracking household expenses, credit card bills, and savings goals. It imports Pix payment receipts shared from Android and can sync transactions to Google Sheets.
 
+<p>
+  <img src="./media/gestao-santa-rosa-inicio.png" width="240" alt="Gestão Financeira Santa Rosa dashboard with sample balances and transactions">
+  <img src="./media/gestao-santa-rosa-relatorio.png" width="240" alt="Gestão Financeira Santa Rosa monthly report with sample income and expenses">
+</p>
+
 ### Entregaê
 
 A Java Android app for delivery drivers to log their shifts, estimate fuel costs, and track earnings per kilometer.
