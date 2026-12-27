@@ -3,22 +3,52 @@
 # ![Érick Sanchez](./media/profile-banner.png)
 
 <p align="center"><strong>Suporte a sistemas e ERP · Infraestrutura de TI · Back-end em Lua</strong></p>
-<p align="center">Salto, SP, Brasil<br>
-<a href="https://www.linkedin.com/in/erick-alexandre-sanchez/">LinkedIn</a> · <a href="mailto:erickfelippesanchez@gmail.com">E-mail</a></p>
+<p align="center">Salto, SP, Brasil · <a href="https://www.linkedin.com/in/erick-alexandre-sanchez/">LinkedIn</a> · <a href="mailto:erickfelippesanchez@gmail.com">E-mail</a></p>
+
+<p align="center">
+  <img alt="Lua" src="https://img.shields.io/badge/Lua-173447?style=flat-square&amp;logo=lua&amp;logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-173447?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
+  <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-173447?style=flat-square&amp;logo=mariadb&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-173447?style=flat-square&amp;logo=linux&amp;logoColor=white">
+  <img alt="Zabbix" src="https://img.shields.io/badge/Zabbix-173447?style=flat-square">
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-173447?style=flat-square&amp;logo=grafana&amp;logoColor=white">
+</p>
+
+## Projetos
+
+### [Mandaqui](https://mandaqui.net/)
+
+Plataforma de gestão de delivery para restaurantes. Defino requisitos e valido melhorias nos fluxos de agendamento, pagamento e edição de pedidos pelo WhatsApp implementadas com o Codex.
+
+<a href="https://mandaqui.net/"><img src="./media/mandaqui-whatsapp.png" width="640" alt="Demonstração pública de um pedido pelo WhatsApp no site do Mandaqui"></a>
+
+<details>
+<summary>Ver a tela de cadastro de produtos</summary>
+
+<p>Exemplo de configuração de disponibilidade de um item no cardápio.</p>
+<img src="./media/mandaqui-produto.png" width="360" alt="Tela do Mandaqui para definir quando um produto aparece no cardápio">
+
+</details>
+
+### [Gestão Financeira Santa Rosa](https://github.com/ericknervous/gestao-financeira-santa-rosa)
+
+App Android em Java para acompanhar despesas, faturas e metas do orçamento familiar. Lê comprovantes Pix compartilhados no Android e permite sincronizar lançamentos com Google Sheets.
+
+### [Entregaê](https://github.com/ericknervous/entregae)
+
+App Android em Java para entregadores registrarem jornadas, calcularem custos de gasolina e acompanharem faturamento por quilômetro.
+
+## IA no desenvolvimento
+
+![OpenAI Codex](https://img.shields.io/badge/OpenAI-Codex-1C675C?style=flat-square) ![Anthropic Claude Code](https://img.shields.io/badge/Anthropic-Claude%20Code-A5482F?style=flat-square)
+
+Uso **Codex, da OpenAI**, e **Claude Code, da Anthropic**, para explorar repositórios, investigar bugs e preparar alterações no código.
 
 ## Experiência técnica
 
-| Área | Experiência |
-| --- | --- |
-| **ERP e sistemas fiscais** | Suporte a usuários em todos os módulos do ConnectStore, incluindo emissão de NF-e, NFC-e e NFS-e e uso de certificados digitais. |
-| **Infraestrutura de TI** | Manutenção de estações, Active Directory, Linux, Microsoft 365 e diagnóstico de redes. Monitoramento com Zabbix e painéis no Grafana. |
-| **Back-end** | Desenvolvimento e manutenção de código em Lua. Experiência prática com APIs e MariaDB. |
-
-## Projeto em destaque
-
-### Mandaqui
-
-No Mandaqui, uma plataforma de gestão de delivery para restaurantes, defino requisitos e acompanho a validação de melhorias no agendamento, nos pagamentos e na edição de pedidos pelo WhatsApp. [Conheça o Mandaqui](https://mandaqui.net/)
+- **ERP e sistemas fiscais.** Prestei suporte em todos os módulos do ConnectStore, incluindo emissão de NF-e, NFC-e e NFS-e e uso de certificados digitais.
+- **Infraestrutura de TI.** Monitorei a rede de um provedor com Zabbix e usei painéis no Grafana. Atuei com manutenção de estações, Active Directory, Linux, Microsoft 365 e diagnóstico de redes.
+- **Back-end.** Desenvolvi e mantive código em Lua. Tenho experiência prática com APIs e MariaDB.
 
 ## Formação
 
