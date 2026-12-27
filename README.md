@@ -1,23 +1,27 @@
-# Érick Sanchez
+<p align="right"><strong>Português</strong> · <a href="https://github.com/ericknervous/ericknervous/blob/main/README.en.md" lang="en">English</a></p>
 
-**Suporte a sistemas e ERP · Infraestrutura de TI · Back-end em Lua**
+# ![Érick Sanchez](./media/profile-banner.png)
 
-Salto, SP
+<p align="center"><strong>Suporte a sistemas e ERP · Infraestrutura de TI · Back-end em Lua</strong></p>
+<p align="center">Salto, SP, Brasil<br>
+<a href="https://www.linkedin.com/in/erick-alexandre-sanchez/">LinkedIn</a> · <a href="mailto:erickfelippesanchez@gmail.com">E-mail</a></p>
 
 ## Experiência técnica
 
-- Prestei suporte a usuários em todos os módulos do **ERP ConnectStore**, incluindo emissão de notas fiscais eletrônicas e uso de certificados digitais.
-- Atuei com **manutenção de estações, Active Directory e diagnóstico de redes**. Tenho experiência com Linux, Microsoft 365, monitoramento no Zabbix e painéis no Grafana.
-- Desenvolvi aplicações **back-end em Lua** e trabalho com APIs e MariaDB.
+| Área | Experiência |
+| --- | --- |
+| **ERP e sistemas fiscais** | Suporte a usuários em todos os módulos do ConnectStore, incluindo emissão de NF-e, NFC-e e NFS-e e uso de certificados digitais. |
+| **Infraestrutura de TI** | Manutenção de estações, Active Directory, Linux, Microsoft 365 e diagnóstico de redes. Monitoramento com Zabbix e painéis no Grafana. |
+| **Back-end** | Desenvolvimento e manutenção de código em Lua. Experiência prática com APIs e MariaDB. |
 
 ## Projeto em destaque
 
-No **Mandaqui**, plataforma de gestão de delivery para restaurantes, defino requisitos e acompanho a validação de melhorias no agendamento, nos pagamentos e na edição de pedidos pelo WhatsApp. [Site do projeto](https://mandaqui.net/)
+### Mandaqui
+
+No Mandaqui, uma plataforma de gestão de delivery para restaurantes, defino requisitos e acompanho a validação de melhorias no agendamento, nos pagamentos e na edição de pedidos pelo WhatsApp. [Conheça o Mandaqui](https://mandaqui.net/)
 
 ## Formação
 
 - Gestão de Tecnologia da Informação pela Fatec Itu
 - Pós-graduação em Informática na Educação pela Faculdade Alcance
 - Técnico em Informática pelo IFSP
-
-[LinkedIn](https://www.linkedin.com/in/erick-alexandre-sanchez/) · [E-mail](mailto:erickfelippesanchez@gmail.com)
